@@ -23,10 +23,20 @@
 
 ## Later V1 workflow
 
-An interactive intake accepts storyline, proposed cast and director, budget,
-and release strategy, allowing unknown inputs. A report presents comparable
-evidence, forecast uncertainty, and, when required deal terms are supplied,
-studio receipts, break-even gross, ROI, NPV, scenario results, and sensitivities.
+The guided form asks for a short synopsis, genre, proposed cast and director,
+estimated production budget, and planned theatrical release strategy. Users
+can leave unknown fields blank. The first report shows estimated worldwide
+original-run theatrical gross, comparable films, and uncertainty, or explains
+why the evidence is insufficient.
+
+Add strategy suggestions after the forecast and comparable report work.
+Each suggestion identifies a specific action and cites its supporting evidence.
+Users can edit a supported forecast input and compare the original and revised
+estimates and comparables under the same rules. The difference is a scenario
+estimate under the stated assumptions.
+
+When required deal terms are supplied, the report can show studio receipts,
+break-even gross, ROI, NPV, scenario results, and sensitivities.
 Any investment recommendation must follow approved criteria and cite the
 underlying evidence and assumptions. A missing required input produces a
 clear explanation and withholds the affected output.

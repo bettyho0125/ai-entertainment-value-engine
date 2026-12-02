@@ -19,6 +19,9 @@ Begin with a deterministic forecast. Evaluate whether pretrained AI improves
 forecast accuracy, comparable quality, or analyst efficiency. The eventual V1
 workflow accepts an unreleased concept and returns evidence, a gross forecast,
 and conditional investment analysis using approved cash-flow assumptions.
+Users enter a short synopsis and known details in a guided form, then see a
+worldwide gross estimate, comparable films, and suggestions they can explore
+by comparing revised forecasts.
 
 ## Roadmap
 

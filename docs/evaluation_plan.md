@@ -59,6 +59,15 @@ consistent analyst rubric.
 - Verify financial formulas with synthetic cases and hand-checked calculations.
   Historical ROI and NPV performance claims require actual deal cash flows.
 
+## Strategy suggestions
+
+Have film analysts review suggestions for specificity, grounding in the cited
+evidence, and whether the user can act on them. Check that variant reports show
+the changed inputs, the original and revised estimates, and any changes in
+comparables. Use the same forecast rules for both estimates. Interpret the
+difference as a scenario comparison under the stated assumptions. Review
+suggestion quality separately from historical forecast accuracy.
+
 ## Acceptance decisions
 
 The product owner must approve wide-release eligibility and treatment of
