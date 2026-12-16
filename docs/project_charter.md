@@ -3,10 +3,10 @@
 ## Business objective
 
 Evaluate whether AI-assisted content understanding and comparable analysis
-improve movie investment decision support. The first measurable objective is
-accuracy of reported worldwide theatrical gross forecasts on historical films.
-Comparable relevance supports that objective. Analyst effort and extraction
-accuracy provide separate measures of AI value.
+improve movie investment decision support. The first milestone tests whether an analyst can turn
+a fictional brief into a reviewable report using on-demand research. Measure
+comparable relevance, evidence quality and effort. Measure forecast accuracy
+later on released films with withheld outcomes.
 
 ## Approved direction
 
@@ -15,8 +15,9 @@ accuracy provide separate measures of AI value.
   provider definition and excluding later rereleases. The initial wide-release benchmark forecasts 28
   days before opening and uses evidence available through December 31, 2025,
   subject to each case's earlier forecast cutoff for inputs.
-- Validate the evaluator on released films before extending it to unreleased
-  concepts. Establish a deterministic baseline before evaluating AI features.
+- Start with a manual concept pilot, then automate the verified steps.
+  Compare AI against deterministic baselines before claiming improvement.
+
 - Use pretrained models only. Use deterministic financial calculations and
   explicit, user-approved business assumptions.
 - Preserve V2 and V3 on the roadmap. Franchise expansion, game adaptation,
@@ -36,9 +37,11 @@ Roles describe proposed responsibilities. Individual assignments are open.
 
 ## Success and open decisions
 
-Success requires a rights-cleared, sufficiently representative dataset for the
-target, a reproducible point-in-time benchmark, and a report that distinguishes
-observations, estimates, and assumptions. Each AI component needs evidence of
+Pilot success means the analyst can trace selections, exclusions and
+calculations or explain an abstention. Accuracy claims require a representative,
+rights-cleared historical sample and reproducible point-in-time evaluation.
+
+Each AI component needs evidence of
 its claimed benefit. Quantitative acceptance thresholds remain open until the
 product owner defines meaningful error and coverage tolerances.
 

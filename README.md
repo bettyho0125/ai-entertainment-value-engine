@@ -3,25 +3,21 @@
 An AI-assisted decision-support project for evaluating the commercial potential,
 financial value, and investment risk of entertainment IP.
 
-**Current phase** — Phase 1 documentation. The repository has no application
-implementation. The existing local environment uses macOS and Python 3.12.10
+**Current phase** — Personal prototype with a read-only TMDB lookup. The existing local environment uses macOS and Python 3.12.10
 in `.venv`.
 
 ## V1 — AI Movie Investment Evaluator
 
-The first milestone evaluates already released films to test whether historical
-comparables can forecast **reported worldwide theatrical gross for the original
-run** for movies released theatrically in the United States. Each replay hides
-the target outcome until scoring. Source rights, market coverage, and the gross
-reporting basis are pending feasibility review.
+Start with an unreleased movie concept. A pretrained AI suggests comparable
+films, then the analyst verifies their results on demand. Python will compute
+a worldwide original-run theatrical gross estimate when evidence supports it.
+A report can also explain why an estimate is unavailable. No upfront movie
+database or model training is required.
 
-Begin with a deterministic forecast. Evaluate whether pretrained AI improves
-forecast accuracy, comparable quality, or analyst efficiency. The eventual V1
-workflow accepts an unreleased concept and returns evidence, a gross forecast,
-and conditional investment analysis using approved cash-flow assumptions.
-Users enter a short synopsis and known details in a guided form, then see a
-worldwide gross estimate, comparable films, and suggestions they can explore
-by comparing revised forecasts.
+See the [manual pilot](docs/manual_pilot.md) for a fictional case and the
+[source review](docs/data_feasibility_audit.md) for outstanding checks.
+Historical replay will test forecast accuracy separately. Investment metrics
+depend on approved deal assumptions.
 
 ## Roadmap
 
@@ -44,3 +40,15 @@ by comparing revised forecasts.
 - [Evaluation plan](docs/evaluation_plan.md)
 - [Development roadmap](docs/roadmap.md)
 - [AI coding agent instructions](AGENTS.md)
+
+## Local TMDB lookup
+
+For a personal noncommercial connection check, put the API Read Access
+Token in the ignored project file `.env` as `TMDB_READ_ACCESS_TOKEN=...`
+or export that variable. Keep the file private. Run `.venv/bin/python tmdb.py`
+for Gravity (2013) or append a positive TMDB movie ID. The command prints
+a single JSON report without caching movie records. Zero or missing budget
+and revenue appear as null. Revenue is unverified for original-run forecasting.
+The command is separate from historical replay.
+
+This product uses the TMDB API but is not endorsed or certified by TMDB.

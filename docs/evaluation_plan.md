@@ -1,5 +1,15 @@
 # Evaluation plan
 
+## Manual concept check
+
+Review the [pilot](manual_pilot.md) for relevance, material mismatches,
+unsupported claims, citation accuracy and reasons for abstention. Count
+suggested, screened, verified and excluded titles separately. Track review
+time, cost and response latency when available. Repeat a search to assess
+candidate overlap and compare calculations on identical evidence. Test
+missing amounts, duplicate releases, conflicting currencies and rereleases.
+A fictional case demonstrates workflow only.
+
 ## Historical replay
 
 Use 2000–2022 openings for feasibility and workflow validation and reserve

@@ -2,32 +2,33 @@
 
 ## Users and stories
 
-- A film investment analyst wants to replay a released film with its outcome
-  hidden so they can judge historical forecast performance.
+- A film investment analyst wants to assess a proposed movie from a short
+  synopsis and inspect the evidence behind the estimate.
+- A reviewer later needs historical replay with target outcomes hidden.
+
 - An analyst wants to see why titles were selected and where they differ so
   they can assess the relevance of the historical evidence.
 - A deal reviewer wants to vary costs, receipts, and timing so they can see
   which approved assumptions change the investment outcome.
-- An investment decision-maker eventually wants to submit an unreleased
-  concept and receive a reviewable forecast and decision-support report.
+## First milestone — concept report
 
-## First milestone
+Use a fictional brief manually before automating intake. Require a synopsis.
+Accept optional genre, planned budget and currency, audience, cast, director,
+language and release strategy. Label inferred traits separately and ask for
+clarification when an unknown changes eligibility.
 
-| Requirement | Expected behavior |
-|---|---|
-| Historical case intake | Select a released film, decision date, and versioned input snapshot. Hide the actual gross from the forecast pipeline. |
-| Comparable selection | Filter, score, and select eligible earlier films. Explain content, commercial profile, cast and director signals, and material differences where available. |
-| Forecast | Return a deterministic median estimate of worldwide original-run theatrical gross from the pre-release snapshot, or an insufficient-evidence result with reasons. |
-| Historical assessment | Reveal actual gross after forecast generation and compare on the same basis. Record forecast and abstention counts. |
-| Traceability | Expose comparable IDs, selection reasons, observations, exclusions, and data and rule versions. |
+1. Summarize the concept and show the proposed comparison criteria.
+2. Propose 10–20 candidates with reasons and material differences. Show
+   exclusions, unresolved facts and sources alongside verified observations.
+3. Report worldwide original-run gross in nominal USD and descriptive
+   scenarios under the [pilot rules](valuation_methodology.md), or explain
+   the missing evidence and next check. Flag selection bias and key risks.
+4. Separate user assumptions from sourced facts and calculated results.
+   Include decision date, retrieval dates, rule version and source links.
 
 ## Later V1 workflow
 
-The guided form asks for a short synopsis, genre, proposed cast and director,
-estimated production budget, and planned theatrical release strategy. Users
-can leave unknown fields blank. The first report shows estimated worldwide
-original-run theatrical gross, comparable films, and uncertainty, or explains
-why the evidence is insufficient.
+Add guided intake and a separate historical replay workflow.
 
 Add strategy suggestions after the forecast and comparable report work.
 Each suggestion identifies a specific action and cites its supporting evidence.
@@ -43,7 +44,6 @@ clear explanation and withholds the affected output.
 
 ## Open decisions
 
-Approve the intended user and decision stage, minimum input fields, whether
-manual comparable overrides are permitted, thresholds for abstention, and the
-form of any eventual recommendation. The first milestone can be assessed in a
-local batch workflow before committing to an application interface.
+Confirm the user and decision stage, proposed intake fields, comparable
+overrides, abstention thresholds and recommendation criteria. The pilot
+requires no application interface.

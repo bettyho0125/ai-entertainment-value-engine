@@ -21,8 +21,11 @@
   evaluation.
 - Verify data rights before storing, embedding, sharing, or transmitting data.
   Keep credentials, private project briefs, and licensed raw data out of Git.
-- Require evidence for extracted values. LLMs may extract or explain grounded
-  information. Python owns forecast aggregation and financial calculations.
+- For concept research, record AI candidates and reasons before gross lookup.
+  Verify each cited value and release basis. Abstain when evidence is inadequate.
+  A live search cannot substitute for a dated historical replay.
+- LLMs may propose candidates, extract and explain grounded information.
+  Python owns forecast aggregation and financial calculations.
 
 ## Verification during implementation
 

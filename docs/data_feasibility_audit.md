@@ -1,6 +1,19 @@
-# Data feasibility audit plan
+# On-demand source review and historical feasibility
 
-## Current findings
+## First milestone
+
+For each candidate provider, record permitted access method, commercial use,
+display, retention, external inference, attribution and cost. Verify identity,
+U.S. release pattern, market coverage, currency, finalization and treatment
+of rereleases. Compare conflicting values on the same basis and leave
+unresolved records out. Report failed lookups alongside usable observations.
+
+The [manual pilot](manual_pilot.md) checks two public title pages. Provider
+selection is open. Before automating, confirm usable release-level data and
+terms for the intended product. If unavailable, test another permitted source
+or seek approval to revise scope. Do not silently substitute lifetime revenue.
+
+## Prior ranking findings
 
 The local annual worldwide rankings contain 200 entries per year across all 26
 years from 2000 through 2025. Field coverage across the 5,200 ranked rows is:
@@ -18,7 +31,10 @@ IDs, U.S. opening dates, and evidence of when grosses became available. Reuse
 rights and original-run gross still need verification before the rankings can
 support the benchmark. No holdout forecasts were scored.
 
-## Population and sample
+## Later historical audit — proposed sample
+
+The following roster checks support backtesting. They are deferred until
+historical evaluation and do not gate concept research.
 
 Use original U.S. theatrical openings from January 1, 2000 through
 December 31, 2025 as the proposed audit population. Include wide-at-opening,

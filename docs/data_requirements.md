@@ -1,5 +1,14 @@
 # Data requirements
 
+## On-demand evidence
+
+Collect only what the case needs. Record the brief version, decision date,
+candidate order, discovery method, reasons, discrepancies, URLs, retrieval
+time and use permissions. Verify title, year and release identity before
+joining observations. Keep AI suggestions separate from verified records.
+Unresolved rights block the affected use. A source link alone cannot verify
+a gross window. Apply historical availability checks separately for replay.
+
 ## Population and forecast label
 
 Start with films released theatrically in the United States. Forecast one

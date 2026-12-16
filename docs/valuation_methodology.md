@@ -1,6 +1,26 @@
 # Valuation methodology
 
-## Comparable-based forecast
+## Concept pilot rules v0.1 — proposed for review
+
+1. List 10–20 plausible films by premise, genre and intended audience before
+   gross lookup. Include less familiar films. Record differences and unknowns.
+   Screen for U.S. theatrical release, compatible release strategy and language
+   when specified, and a shared premise or genre. Deduplicate by release.
+   Freeze the screened list before financial lookup. Do not replace failures
+   based on gross.
+2. Include every screened film with verified original-run worldwide gross
+   on the same reporting basis in nominal USD by the decision date. Exclude
+   unresolved conflicts, ambiguous windows and missing amounts with reasons.
+   Flag inflation, era differences and possible bias from missing titles.
+3. For a dry run, require at least five verified films and at least half of
+   screened titles with usable results. Otherwise abstain. These provisional
+   thresholds illustrate behavior and require review before implementation.
+4. Python sorts eligible amounts and linearly interpolates at zero-based
+   position (n − 1) × p for p = 0.25, 0.50 and 0.75. Report descriptive
+   downside, base (median) and upside. Show the range of medians obtained
+   by omitting each title once. These are uncalibrated scenarios.
+
+## Historical benchmark
 
 1. Filter to films with compatible territory, release scope, and gross window
    whose comparable outcomes were available by the case decision date. Exclude
