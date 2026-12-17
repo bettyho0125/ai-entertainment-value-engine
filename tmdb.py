@@ -23,7 +23,7 @@ def token():
     return value
 
 
-def lookup(movie_id):
+def request(path):
     auth = token()
     context = ssl.create_default_context()
     # Some macOS Python installations lack a default CA bundle.
@@ -31,7 +31,7 @@ def lookup(movie_id):
         context.load_verify_locations(cafile="/etc/ssl/cert.pem")
     connection = http.client.HTTPSConnection("api.themoviedb.org", timeout=15, context=context)
     try:
-        connection.request("GET", f"/3/movie/{movie_id}?append_to_response=credits",
+        connection.request("GET", "/3/" + path,
                            headers={"Authorization": "Bearer " + auth})
         response = connection.getresponse()
         if response.status != 200:
@@ -39,15 +39,32 @@ def lookup(movie_id):
         data = json.load(response)
     finally:
         connection.close()
-    if not isinstance(data, dict) or data.get("id") != movie_id:
+    if not isinstance(data, dict):
+        raise ValueError("Unexpected TMDB response.")
+    return data
+
+
+REVENUE = "revenue (original run unverified)"
+
+
+def amount(value):
+    return value if type(value) is int and value > 0 else None
+
+
+def lookup(movie_id):
+    data = request(f"movie/{movie_id}?append_to_response=credits")
+    if data.get("id") != movie_id:
         raise ValueError("Unexpected TMDB movie response.")
     credits = data.get("credits") or {}
     return {
         "source": f"https://www.themoviedb.org/movie/{movie_id}",
         "title": data.get("title"),
+        "original_title": data.get("original_title"),
+        "release_date": data.get("release_date"),
+        "genres": [g["name"] for g in data.get("genres") or []],
         "synopsis": data.get("overview") or None,
-        "budget": data.get("budget") or None,
-        "revenue (original run unverified)": data.get("revenue") or None,
+        "budget": amount(data.get("budget")),
+        REVENUE: amount(data.get("revenue")),
         "cast": [p["name"] for p in credits.get("cast", [])[:5]],
         "directors": [p["name"] for p in credits.get("crew", [])
                       if p.get("job") == "Director"],

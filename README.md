@@ -52,3 +52,31 @@ and revenue appear as null. Revenue is unverified for original-run forecasting.
 The command is separate from historical replay.
 
 This product uses the TMDB API but is not endorsed or certified by TMDB.
+
+## Compare a shortlist
+
+Use the same TMDB token as above. Screen candidates first and record the
+reason for each selection before looking up financials. Run this example
+from the repository root or replace `-` with a local CSV path and omit the
+here-document. Keep private shortlists and reports outside Git.
+
+```sh
+.venv/bin/python comparables.py - <<'CSV'
+title,year,reason
+Gravity,2013,Orbital survival
+The Martian,2015,Engineering and rescue
+CSV
+```
+
+The command sends titles, primary release years and matched IDs to TMDB.
+Reasons stay in the local Markdown output. Use the original or English
+title and TMDB's primary year, which can differ from the US opening year.
+Only a unique case-insensitive match confirmed in movie details counts.
+Duplicates share one TMDB ID. Searches over ten pages require manual
+review to bound request volume. Unknown financial fields stay unknown.
+
+Exit 0 means every row matched or was a duplicate. Exit 1 leaves a partial
+report with unresolved rows. Exit 2 indicates an input or setup problem.
+The report shows up to five cast members. Currency, US theatrical eligibility
+and original-run coverage still need verification before forecasting.
+Run offline checks with `.venv/bin/python -m unittest -v`.
